@@ -1,0 +1,4 @@
+{
+  "name": "Review Detective",
+  "description": "A modern dashboard for detecting AI-generated and fake reviews using your Flask backend."
+}
